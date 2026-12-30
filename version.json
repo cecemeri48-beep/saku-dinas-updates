@@ -1,0 +1,9 @@
+{
+  "app": "saku-dinas",
+  "version": "1.4.4",
+  "created_at": "2026-12-31T05:07:21",
+  "notes": "Rilis awal dengan fitur Auto-Update Online (data lokal tetap aman).",
+  "patch_filename": "PATCH-Saku-Dinas_v1.4.4_2026-12-31.zip",
+  "patch_sha256": "32b7f5aea60d21249ea5dcb9377265d8c0e728ce8c08d8b005beffec9e8b1c59",
+  "patch_url": "https://github.com/cecemeri48-beep/saku-dinas-updates/releases/download/v1.4.4/PATCH-Saku-Dinas_v1.4.4_2026-12-31.zip"
+}
